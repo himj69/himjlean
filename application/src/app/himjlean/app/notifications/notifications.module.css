@@ -1,0 +1,153 @@
+/* Cloche et panneau des notifications. Le panneau pousse le contenu sur grand écran,
+   se superpose sur tablette et passe en plein écran sur mobile. */
+
+.bell { position: relative; }
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: var(--tone-red);
+  color: #fff;
+  font-size: .64rem;
+  font-weight: 650;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+.badge[data-shape="oval"] { gap: 4px; right: -12px; padding: 0 6px; }
+.badge [data-empty] { opacity: .65; }
+.badgeSeparator { width: 1px; height: 9px; background: currentColor; opacity: .55; }
+
+.panel {
+  position: fixed;
+  top: var(--workspace-topbar-height, 52px);
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  width: var(--notification-width, 640px);
+  max-width: 100vw;
+  container-type: inline-size;
+  border-left: 1px solid var(--color-header-border);
+  background: var(--color-hero-bottom);
+  color: var(--color-cold-white);
+}
+.separator {
+  position: absolute;
+  inset: 0 auto 0 -4px;
+  width: 8px;
+  cursor: col-resize;
+  touch-action: none;
+}
+.separator:hover, .separator:focus-visible { background: var(--color-header-border); }
+.separator:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: -2px; }
+.backdrop { display: none; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--color-header-border); }
+.header h2 { margin: 0; font-size: 1rem; font-weight: 600; }
+.tabs { display: flex; gap: 4px; padding: 0 16px; border-bottom: 1px solid var(--color-header-border); }
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: -1px;
+  padding: 10px 8px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--workspace-muted);
+  font: inherit;
+  font-size: .85rem;
+  cursor: pointer;
+}
+.tab[aria-pressed="true"] { border-bottom-color: var(--accent-strong); color: var(--color-cold-white); }
+.tab:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: -2px; }
+.tabCount { padding: 0 5px; border-radius: 6px; background: var(--workspace-hover); font-size: .72rem; font-variant-numeric: tabular-nums; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 12px; padding: 12px 16px 0; }
+.filters label { display: grid; gap: 4px; color: var(--workspace-muted); font-size: .78rem; }
+.filters label { min-width: 0; max-width: 100%; }
+.filters select {
+  max-width: min(14rem, 100%);
+  padding: 5px 8px;
+  border: 1px solid var(--color-header-border);
+  border-radius: 8px;
+  background: var(--workspace-surface);
+  color: var(--color-cold-white);
+  font: inherit;
+  font-size: .82rem;
+}
+.filters select:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: 2px; }
+.bulk { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--color-header-border); }
+
+.body { display: grid; grid-template-columns: minmax(0, 1fr); flex: 1; min-height: 0; }
+.body[data-detail] { grid-template-columns: minmax(0, 260px) minmax(0, 1fr); }
+.list { overflow: auto; min-height: 0; overscroll-behavior: contain; }
+.list ul { margin: 0; padding: 0; list-style: none; }
+.list li + li { border-top: 1px solid var(--color-header-border); }
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 16px;
+  border: 0;
+  border-left: 2px solid transparent;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.item:hover, .item[aria-current="true"] { background: var(--workspace-hover); }
+.item:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: -2px; }
+.dot { flex: none; width: 7px; height: 7px; margin-top: 6px; border-radius: 50%; background: transparent; }
+.item[data-unread] .dot { background: var(--accent-strong); }
+.itemText { display: grid; gap: 2px; min-width: 0; }
+.itemText strong { font-size: .85rem; font-weight: 600; }
+.itemText span { color: var(--workspace-muted); font-size: .82rem; overflow-wrap: anywhere; }
+.itemText small { color: var(--workspace-muted); font-size: .74rem; }
+.item:not([data-unread]) .itemText strong { font-weight: 500; }
+/* Passage en dev : barre et titre jaunes. */
+.item[data-highlight] { border-left-color: var(--tone-yellow); }
+.item[data-highlight] strong, .detail h3[data-highlight] { color: var(--tone-yellow); }
+.empty { margin: 0; padding: 16px; color: var(--workspace-muted); }
+.error { display: grid; gap: 8px; justify-items: start; padding: 16px; }
+.error p { margin: 0; color: var(--tone-red); }
+
+.detail { display: grid; align-content: start; gap: 8px; overflow: auto; overscroll-behavior: contain; padding: 16px; border-left: 1px solid var(--color-header-border); }
+.detail h3 { margin: 0; font-size: 1rem; font-weight: 600; }
+.detail p { margin: 0; overflow-wrap: anywhere; }
+.muted { color: var(--workspace-muted); font-size: .8rem; }
+.detailActions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.back { display: none; justify-self: start; }
+
+@container (max-width: 559px) {
+  .body[data-detail] { grid-template-columns: minmax(0, 1fr); }
+  .body[data-detail] .list { display: none; }
+  .detail { border-left: 0; }
+  .back { display: inline-flex; }
+}
+
+/* Tablette : le panneau se superpose au contenu, avec un fond assombri. */
+@media (max-width: 74.99rem) {
+  .backdrop { display: block; position: fixed; inset: var(--workspace-topbar-height, 52px) 0 0; z-index: 19; background: rgb(0 0 0 / 45%); }
+  .panel { width: min(640px, 100vw); }
+  .separator { display: none; }
+}
+/* Mobile : plein écran, une colonne à la fois. */
+@media (max-width: 47.99rem) {
+  .panel { top: 0; z-index: 40; width: 100vw; border-left: 0; }
+  .backdrop { display: none; }
+  .body[data-detail] { grid-template-columns: minmax(0, 1fr); }
+  .body[data-detail] .list { display: none; }
+  .detail { border-left: 0; }
+  .back { display: inline-flex; }
+}
+

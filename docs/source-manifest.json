@@ -1,0 +1,1238 @@
+{
+  "source_commit": "b36e9397a8da7567e2deb4e9d51727b28728a222",
+  "plugin_commit": "47caaba1b9fc04d3a19ef135855a91ee8fb4ec53",
+  "files": [
+    {
+      "source": ".env.example",
+      "destination": "application/.env.example",
+      "source_sha256": "a9660016eb9cc2deb93956215407de9f2fc6db590493050dc2de389367d085c7",
+      "prepared_sha256": "11afd5d409f0977e3bb37c2c5491630ebcdb8444892562c629adee7f39de3453",
+      "adaptation": "Exemple vide limité aux variables himjlean ; variables du formulaire de conseil retirées."
+    },
+    {
+      "source": ".gitignore",
+      "destination": "application/.gitignore",
+      "source_sha256": "476e65cb4f1da31cad9d2edbdd7840a3a3bf00dc3d26802ab931f759da116d0a",
+      "prepared_sha256": "476e65cb4f1da31cad9d2edbdd7840a3a3bf00dc3d26802ab931f759da116d0a",
+      "adaptation": null
+    },
+    {
+      "source": ".nvmrc",
+      "destination": "application/.nvmrc",
+      "source_sha256": "55075b5ec4e8b31936cbbc282b8829116d1fd48f2f2f1856dee592a6650700ce",
+      "prepared_sha256": "55075b5ec4e8b31936cbbc282b8829116d1fd48f2f2f1856dee592a6650700ce",
+      "adaptation": null
+    },
+    {
+      "source": "eslint.config.mjs",
+      "destination": "application/eslint.config.mjs",
+      "source_sha256": "f83bb72d82fd9c63dc34868bb74d0d3afa043dfb730f31eebb7d7e7dea6d0429",
+      "prepared_sha256": "f83bb72d82fd9c63dc34868bb74d0d3afa043dfb730f31eebb7d7e7dea6d0429",
+      "adaptation": null
+    },
+    {
+      "source": "next.config.ts",
+      "destination": "application/next.config.ts",
+      "source_sha256": "5b1b6d01d7ed3cf1b34f2bff6a6067d94003795d7402482af91baf09fd95d06b",
+      "prepared_sha256": "5b1b6d01d7ed3cf1b34f2bff6a6067d94003795d7402482af91baf09fd95d06b",
+      "adaptation": null
+    },
+    {
+      "source": "package-lock.json",
+      "destination": "application/package-lock.json",
+      "source_sha256": "5ba2f36ad198a92d951ab2efd7ce4a83b6ac25991afb05fa0fe1c3fdbcc6f097",
+      "prepared_sha256": "207e668787fbb08d8b49962eb3a3a26ac75ae81f292d42097e60e27334cfc9c6",
+      "adaptation": "Correctifs ciblés des dépendances transitives de la copie publique : cross-spawn, semver, TypeScript ESLint et minimatch ; dépendances directes inchangées."
+    },
+    {
+      "source": "package.json",
+      "destination": "application/package.json",
+      "source_sha256": "1bd0a583d2097eca46ea3ae1697ceed8d106b0d71024183c63d0cea1a5833079",
+      "prepared_sha256": "295bd89074a45d1d1c34c68b4bcbd5215477a962b029917a21bf8c5671f051f7",
+      "adaptation": "Commandes limitées aux sources conservées ; aucune commande de base distante ou diagnostic privé."
+    },
+    {
+      "source": "playwright.unit.config.ts",
+      "destination": "application/playwright.unit.config.ts",
+      "source_sha256": "87ff6fcffbe71e189e20fa72e347f166e884822d2926ee9dae6a0e176fa955ad",
+      "prepared_sha256": "87ff6fcffbe71e189e20fa72e347f166e884822d2926ee9dae6a0e176fa955ad",
+      "adaptation": null
+    },
+    {
+      "source": "postcss.config.mjs",
+      "destination": "application/postcss.config.mjs",
+      "source_sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "prepared_sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "adaptation": null
+    },
+    {
+      "source": "public/fonts/Oswald_600SemiBold.ttf",
+      "destination": "application/public/fonts/Oswald_600SemiBold.ttf",
+      "source_sha256": "901c0d593fcb06080fd49d01262391254e472efd4e1d21734557e9ef869922d6",
+      "prepared_sha256": "901c0d593fcb06080fd49d01262391254e472efd4e1d21734557e9ef869922d6",
+      "adaptation": null
+    },
+    {
+      "source": "public/images/agent-code-vers-himjlean.svg",
+      "destination": "application/public/images/agent-code-vers-himjlean.svg",
+      "source_sha256": "e3820eaa6f31ae78e6521e6ad36ea5a28663d7ebe10a56b2b2a91c95a95d595e",
+      "prepared_sha256": "e3820eaa6f31ae78e6521e6ad36ea5a28663d7ebe10a56b2b2a91c95a95d595e",
+      "adaptation": null
+    },
+    {
+      "source": "public/images/himj-cameleon-blanc.svg",
+      "destination": "application/public/images/himj-cameleon-blanc.svg",
+      "source_sha256": "170a3346a5343611f79ef270f8cab5032e1a3668c4bf37ca1a7ba7cc6a5f4e9e",
+      "prepared_sha256": "170a3346a5343611f79ef270f8cab5032e1a3668c4bf37ca1a7ba7cc6a5f4e9e",
+      "adaptation": null
+    },
+    {
+      "source": "public/images/himj-cameleon-noir.svg",
+      "destination": "application/public/images/himj-cameleon-noir.svg",
+      "source_sha256": "eedd1c1637a23f61681edc9b974e63e5104c7b255d9d479f84468dd097c81a52",
+      "prepared_sha256": "eedd1c1637a23f61681edc9b974e63e5104c7b255d9d479f84468dd097c81a52",
+      "adaptation": null
+    },
+    {
+      "source": "public/images/himjlean-claude-ai-icon.svg",
+      "destination": "application/public/images/himjlean-claude-ai-icon.svg",
+      "source_sha256": "ef7c56b572c396bb5dfbdd93ba19dfcc64ffb810176063bf2c332720eb653e9e",
+      "prepared_sha256": "ef7c56b572c396bb5dfbdd93ba19dfcc64ffb810176063bf2c332720eb653e9e",
+      "adaptation": null
+    },
+    {
+      "source": "public/images/himjlean-openai.svg",
+      "destination": "application/public/images/himjlean-openai.svg",
+      "source_sha256": "025a6bbb5ebc09f720358288be88e206d22bbb1075e18d22669aba997551d0d1",
+      "prepared_sha256": "025a6bbb5ebc09f720358288be88e206d22bbb1075e18d22669aba997551d0d1",
+      "adaptation": null
+    },
+    {
+      "source": "public/images/himjlean-opencode.svg",
+      "destination": "application/public/images/himjlean-opencode.svg",
+      "source_sha256": "5eca1cec54dc5c40e13832e724b10f758ee584922a52514af12029ed6547f0e3",
+      "prepared_sha256": "5eca1cec54dc5c40e13832e724b10f758ee584922a52514af12029ed6547f0e3",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/.well-known/oauth-protected-resource/mcp/route.ts",
+      "destination": "application/src/app/.well-known/oauth-protected-resource/mcp/route.ts",
+      "source_sha256": "12278dcc80bf2ee660fc0995859ff13bd8405cff35f7a3c29180e41bed17eb21",
+      "prepared_sha256": "12278dcc80bf2ee660fc0995859ff13bd8405cff35f7a3c29180e41bed17eb21",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/globals.css",
+      "destination": "application/src/app/globals.css",
+      "source_sha256": "547614db2f200a1b1a279001aeb83c306feead06f71e733e19ddabbe07cdf492",
+      "prepared_sha256": "547614db2f200a1b1a279001aeb83c306feead06f71e733e19ddabbe07cdf492",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/AccountMenu.tsx",
+      "destination": "application/src/app/himjlean/AccountMenu.tsx",
+      "source_sha256": "0e076d3c184cdb1c66c52113b66bc6d3d91d5d20a41f28f8ea753e7ce3cfbd4e",
+      "prepared_sha256": "0e076d3c184cdb1c66c52113b66bc6d3d91d5d20a41f28f8ea753e7ce3cfbd4e",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/AgentLogo.tsx",
+      "destination": "application/src/app/himjlean/AgentLogo.tsx",
+      "source_sha256": "f21304d4afaba8405af08a098bb71a4b48ae2943f490b51ac6c4af0fafee86db",
+      "prepared_sha256": "f21304d4afaba8405af08a098bb71a4b48ae2943f490b51ac6c4af0fafee86db",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/DeleteDialog.tsx",
+      "destination": "application/src/app/himjlean/DeleteDialog.tsx",
+      "source_sha256": "125a6de899c9152297bab5d0495e923bb87f253c01818ecda37140aedf7ba331",
+      "prepared_sha256": "125a6de899c9152297bab5d0495e923bb87f253c01818ecda37140aedf7ba331",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/Documentation.tsx",
+      "destination": "application/src/app/himjlean/Documentation.tsx",
+      "source_sha256": "9eba2c052df5c4db43d086ebe680f587d0f8ad4cae994f84d0f46100b46ee153",
+      "prepared_sha256": "9eba2c052df5c4db43d086ebe680f587d0f8ad4cae994f84d0f46100b46ee153",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/DocumentationChrome.tsx",
+      "destination": "application/src/app/himjlean/DocumentationChrome.tsx",
+      "source_sha256": "481dccf6c818255edc455ee80bfdf6136a563b7faac136f5d06dfcad75935f8e",
+      "prepared_sha256": "481dccf6c818255edc455ee80bfdf6136a563b7faac136f5d06dfcad75935f8e",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/HimjleanButtons.tsx",
+      "destination": "application/src/app/himjlean/HimjleanButtons.tsx",
+      "source_sha256": "ee1483a9290093012541d94f5b44078c8f5934c4be4a4f48f2d2f28550c444ec",
+      "prepared_sha256": "ee1483a9290093012541d94f5b44078c8f5934c4be4a4f48f2d2f28550c444ec",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/Installation.tsx",
+      "destination": "application/src/app/himjlean/Installation.tsx",
+      "source_sha256": "7d343be825ce74e586deff1bd7bfec88fa11f7c58fb91921a5661f37a66266e7",
+      "prepared_sha256": "7d343be825ce74e586deff1bd7bfec88fa11f7c58fb91921a5661f37a66266e7",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/SignOutForm.tsx",
+      "destination": "application/src/app/himjlean/SignOutForm.tsx",
+      "source_sha256": "9efda8d7e3e2b79b485173f0706360b638cf389f118eef3d71e0b8e12402a298",
+      "prepared_sha256": "9efda8d7e3e2b79b485173f0706360b638cf389f118eef3d71e0b8e12402a298",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/WorkspaceShortcut.tsx",
+      "destination": "application/src/app/himjlean/WorkspaceShortcut.tsx",
+      "source_sha256": "97418042eaaed3d3a5d34798a96fb1a8ee2faa98aae9ff01f569ca179a105f67",
+      "prepared_sha256": "97418042eaaed3d3a5d34798a96fb1a8ee2faa98aae9ff01f569ca179a105f67",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/SegmentError.tsx",
+      "destination": "application/src/app/himjlean/app/SegmentError.tsx",
+      "source_sha256": "102f472198ca50fc05cfb3b4cfada3a0079f6f1b23799251bbf0e9d56b5bd6a7",
+      "prepared_sha256": "102f472198ca50fc05cfb3b4cfada3a0079f6f1b23799251bbf0e9d56b5bd6a7",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/UpdateBadge.tsx",
+      "destination": "application/src/app/himjlean/app/UpdateBadge.tsx",
+      "source_sha256": "2c1d4a394976bfdb2f3714d2b477bc42fb5f985478a2deb9c43b50bdc11a6494",
+      "prepared_sha256": "2c1d4a394976bfdb2f3714d2b477bc42fb5f985478a2deb9c43b50bdc11a6494",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/WorkspaceDelete.tsx",
+      "destination": "application/src/app/himjlean/app/WorkspaceDelete.tsx",
+      "source_sha256": "04761a02e649257a1b6858864811ff8b4d8fd1c0c9f5e7c43f2cc1f83fe00672",
+      "prepared_sha256": "04761a02e649257a1b6858864811ff8b4d8fd1c0c9f5e7c43f2cc1f83fe00672",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/WorkspaceForm.tsx",
+      "destination": "application/src/app/himjlean/app/WorkspaceForm.tsx",
+      "source_sha256": "855ccfd3a7ffdfdf2162d72f77228b57ccd0287b5db681ba144b3c79ab4e999b",
+      "prepared_sha256": "855ccfd3a7ffdfdf2162d72f77228b57ccd0287b5db681ba144b3c79ab4e999b",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/WorkspaceLoading.tsx",
+      "destination": "application/src/app/himjlean/app/WorkspaceLoading.tsx",
+      "source_sha256": "fd1423b7a673f14e202e8dfb16104d086073d4b70564f0aae0d34c5c86ba6cf4",
+      "prepared_sha256": "fd1423b7a673f14e202e8dfb16104d086073d4b70564f0aae0d34c5c86ba6cf4",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/WorkspaceNavigation.tsx",
+      "destination": "application/src/app/himjlean/app/WorkspaceNavigation.tsx",
+      "source_sha256": "a5baa63c040d773d04a8054bc1dee3e95defb35f31b16ba95d4428ff4d13dfa9",
+      "prepared_sha256": "a5baa63c040d773d04a8054bc1dee3e95defb35f31b16ba95d4428ff4d13dfa9",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/WorkspaceShell.tsx",
+      "destination": "application/src/app/himjlean/app/WorkspaceShell.tsx",
+      "source_sha256": "246ccccfaf3fc0cbcb2721b699043adef0cfc8bcdf04ef880df3f122955837cc",
+      "prepared_sha256": "246ccccfaf3fc0cbcb2721b699043adef0cfc8bcdf04ef880df3f122955837cc",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/actions.ts",
+      "destination": "application/src/app/himjlean/app/actions.ts",
+      "source_sha256": "78eeb97103c8e62b0e8988129a1879d1baca2410478f33935dfc6d2c639cbc93",
+      "prepared_sha256": "78eeb97103c8e62b0e8988129a1879d1baca2410478f33935dfc6d2c639cbc93",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/cadrage/Questionnaire.tsx",
+      "destination": "application/src/app/himjlean/app/cadrage/Questionnaire.tsx",
+      "source_sha256": "4caf4a85954daa9e800e1be8e6cd68f0bb62df1f0302c6d6f42eab21114063e8",
+      "prepared_sha256": "4caf4a85954daa9e800e1be8e6cd68f0bb62df1f0302c6d6f42eab21114063e8",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/cadrage/actions.ts",
+      "destination": "application/src/app/himjlean/app/cadrage/actions.ts",
+      "source_sha256": "c2cf064de1efd38638559d57fd020721895e6fa104f0a9d85c7aab0c70894802",
+      "prepared_sha256": "c2cf064de1efd38638559d57fd020721895e6fa104f0a9d85c7aab0c70894802",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/cadrage/data.ts",
+      "destination": "application/src/app/himjlean/app/cadrage/data.ts",
+      "source_sha256": "bb53f690ff80a54f30884d199ab3d52843b0a22249142d5b5a713a9e7ecf77c0",
+      "prepared_sha256": "bb53f690ff80a54f30884d199ab3d52843b0a22249142d5b5a713a9e7ecf77c0",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/cadrage/questionnaire.module.css",
+      "destination": "application/src/app/himjlean/app/cadrage/questionnaire.module.css",
+      "source_sha256": "461a10b2b0f1771a5c384f75bcb85a603a627c54916cbfd38150c2c34293d971",
+      "prepared_sha256": "461a10b2b0f1771a5c384f75bcb85a603a627c54916cbfd38150c2c34293d971",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/connexions-mcp/page.tsx",
+      "destination": "application/src/app/himjlean/app/connexions-mcp/page.tsx",
+      "source_sha256": "ab9273646206b9e010afc09c766065bf5c6cdf03b7cda7870bcccfce58092949",
+      "prepared_sha256": "ab9273646206b9e010afc09c766065bf5c6cdf03b7cda7870bcccfce58092949",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/derniers-projets/route.ts",
+      "destination": "application/src/app/himjlean/app/derniers-projets/route.ts",
+      "source_sha256": "b5dec9fc1ad59c755d856df09339d1c0f2acdd7b2dc32a6b951d1362e85b7f01",
+      "prepared_sha256": "b5dec9fc1ad59c755d856df09339d1c0f2acdd7b2dc32a6b951d1362e85b7f01",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/error.tsx",
+      "destination": "application/src/app/himjlean/app/error.tsx",
+      "source_sha256": "c1748f80c9f84301f829c7f7dc2de61de9ddc4befb9959d6f70be93c26d966b3",
+      "prepared_sha256": "c1748f80c9f84301f829c7f7dc2de61de9ddc4befb9959d6f70be93c26d966b3",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/layout.tsx",
+      "destination": "application/src/app/himjlean/app/layout.tsx",
+      "source_sha256": "5c365e29aa171a9ff12c665d3576440adc14f1b58c25d08d8c6e5e309ec536a4",
+      "prepared_sha256": "5c365e29aa171a9ff12c665d3576440adc14f1b58c25d08d8c6e5e309ec536a4",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/notifications/NotificationCenter.tsx",
+      "destination": "application/src/app/himjlean/app/notifications/NotificationCenter.tsx",
+      "source_sha256": "c3e3b605bfe12a136ced75f0785588434354a22eb0338815efecd936154ee6ea",
+      "prepared_sha256": "c3e3b605bfe12a136ced75f0785588434354a22eb0338815efecd936154ee6ea",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/notifications/actions.ts",
+      "destination": "application/src/app/himjlean/app/notifications/actions.ts",
+      "source_sha256": "5f1899693b1cdfed72b8d8922061dad2c56bafb55cd1989f56a817189e9e454d",
+      "prepared_sha256": "5f1899693b1cdfed72b8d8922061dad2c56bafb55cd1989f56a817189e9e454d",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/notifications/notifications.module.css",
+      "destination": "application/src/app/himjlean/app/notifications/notifications.module.css",
+      "source_sha256": "8e603c4b18a01fbebcbf0d821d613f7ac2f588f4fccd65748aa9a46cacde70b3",
+      "prepared_sha256": "8e603c4b18a01fbebcbf0d821d613f7ac2f588f4fccd65748aa9a46cacde70b3",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/organisations/[orgId]/error.tsx",
+      "destination": "application/src/app/himjlean/app/organisations/[orgId]/error.tsx",
+      "source_sha256": "9b4baa1a16a7aa6ad3681a4b5333796ee0e59b0717635f6b763608eda8a4bed0",
+      "prepared_sha256": "9b4baa1a16a7aa6ad3681a4b5333796ee0e59b0717635f6b763608eda8a4bed0",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/organisations/[orgId]/layout.tsx",
+      "destination": "application/src/app/himjlean/app/organisations/[orgId]/layout.tsx",
+      "source_sha256": "d27e32ff82aa04091214dd64e1a5f09d91805dbcf6cade6dbb75b1c46e89e596",
+      "prepared_sha256": "d27e32ff82aa04091214dd64e1a5f09d91805dbcf6cade6dbb75b1c46e89e596",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/organisations/[orgId]/page.tsx",
+      "destination": "application/src/app/himjlean/app/organisations/[orgId]/page.tsx",
+      "source_sha256": "b6436f51b98e07555ca881f1021d0777d107243c83899146e5f323860c69b113",
+      "prepared_sha256": "b6436f51b98e07555ca881f1021d0777d107243c83899146e5f323860c69b113",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/organisations/[orgId]/parametres/page.tsx",
+      "destination": "application/src/app/himjlean/app/organisations/[orgId]/parametres/page.tsx",
+      "source_sha256": "0854f802bdfc184d6fc1b8df95f4bd23ab0ee26580b0408ad23e557e42e7f263",
+      "prepared_sha256": "0854f802bdfc184d6fc1b8df95f4bd23ab0ee26580b0408ad23e557e42e7f263",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/organisations/[orgId]/projets/[projectId]/[[...section]]/page.tsx",
+      "destination": "application/src/app/himjlean/app/organisations/[orgId]/projets/[projectId]/[[...section]]/page.tsx",
+      "source_sha256": "0cd6df97653ba41798fc9e4767e17e088e3c749444bfbff74aa08648a3ea2dfc",
+      "prepared_sha256": "0cd6df97653ba41798fc9e4767e17e088e3c749444bfbff74aa08648a3ea2dfc",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/organisations/[orgId]/projets/[projectId]/error.tsx",
+      "destination": "application/src/app/himjlean/app/organisations/[orgId]/projets/[projectId]/error.tsx",
+      "source_sha256": "1a2365abca851ea4af2f247c92a84fd7241a1ba9c6e3f750f2d3daa6cba8079f",
+      "prepared_sha256": "1a2365abca851ea4af2f247c92a84fd7241a1ba9c6e3f750f2d3daa6cba8079f",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/organisations/[orgId]/projets/[projectId]/layout.tsx",
+      "destination": "application/src/app/himjlean/app/organisations/[orgId]/projets/[projectId]/layout.tsx",
+      "source_sha256": "1af4ed29a90b861769a8dfca0de8134b816daa462c3b266d79bf1dac97b169ee",
+      "prepared_sha256": "1af4ed29a90b861769a8dfca0de8134b816daa462c3b266d79bf1dac97b169ee",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/organisations/[orgId]/projets/nouveau/page.tsx",
+      "destination": "application/src/app/himjlean/app/organisations/[orgId]/projets/nouveau/page.tsx",
+      "source_sha256": "e1a939c687c440818916c2bc2c4c3082f5c11bc1e1254b3e81597b7ba324ee10",
+      "prepared_sha256": "e1a939c687c440818916c2bc2c4c3082f5c11bc1e1254b3e81597b7ba324ee10",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/organisations/nouvelle/page.tsx",
+      "destination": "application/src/app/himjlean/app/organisations/nouvelle/page.tsx",
+      "source_sha256": "39d4603d6a29898055c2cf0620bba9d64241e01cef0f575680017cd1ef467f8b",
+      "prepared_sha256": "39d4603d6a29898055c2cf0620bba9d64241e01cef0f575680017cd1ef467f8b",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/page.tsx",
+      "destination": "application/src/app/himjlean/app/page.tsx",
+      "source_sha256": "f97a9fd5ac2955f30da479001e422a3af5fe3863eb77dd49051e07398af07031",
+      "prepared_sha256": "f97a9fd5ac2955f30da479001e422a3af5fe3863eb77dd49051e07398af07031",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/reprendre/route.ts",
+      "destination": "application/src/app/himjlean/app/reprendre/route.ts",
+      "source_sha256": "dc142eb7f32e71c9764e69aeed16f57cee3d90c9c6021d5980e9cb9513c72e82",
+      "prepared_sha256": "dc142eb7f32e71c9764e69aeed16f57cee3d90c9c6021d5980e9cb9513c72e82",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/task-preview/Preview.tsx",
+      "destination": "application/src/app/himjlean/app/task-preview/Preview.tsx",
+      "source_sha256": "bdb75e995a1084ecd9e1c96b65c2d0d645a67f10de50566beb97a63593036032",
+      "prepared_sha256": "bdb75e995a1084ecd9e1c96b65c2d0d645a67f10de50566beb97a63593036032",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/task-preview/TaskDelete.tsx",
+      "destination": "application/src/app/himjlean/app/task-preview/TaskDelete.tsx",
+      "source_sha256": "422430efb792341da277342f9c7cc6c940ad187b011d5bfe99b57cdcb8c2f362",
+      "prepared_sha256": "422430efb792341da277342f9c7cc6c940ad187b011d5bfe99b57cdcb8c2f362",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/task-preview/TaskEditor.tsx",
+      "destination": "application/src/app/himjlean/app/task-preview/TaskEditor.tsx",
+      "source_sha256": "760f0f70bc666d7df9dd0177be06c79e17cee4e9f01ae2c906f74778759c2671",
+      "prepared_sha256": "760f0f70bc666d7df9dd0177be06c79e17cee4e9f01ae2c906f74778759c2671",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/task-preview/TaskStatus.tsx",
+      "destination": "application/src/app/himjlean/app/task-preview/TaskStatus.tsx",
+      "source_sha256": "ff93a692f4b35dd596dda74214ad2849c91b3eab4faeb7c049c5db4c86dab918",
+      "prepared_sha256": "ff93a692f4b35dd596dda74214ad2849c91b3eab4faeb7c049c5db4c86dab918",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/task-preview/actions.ts",
+      "destination": "application/src/app/himjlean/app/task-preview/actions.ts",
+      "source_sha256": "aa676b06e7747eea1bb42b4a796455b2c1b4a6a2d81eb6457ac0ea5af961dd83",
+      "prepared_sha256": "aa676b06e7747eea1bb42b4a796455b2c1b4a6a2d81eb6457ac0ea5af961dd83",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/task-preview/data.ts",
+      "destination": "application/src/app/himjlean/app/task-preview/data.ts",
+      "source_sha256": "540cec81f08cba71c45ab3b45480c0ac6a8329e5fff503486bffe15ac35c5663",
+      "prepared_sha256": "540cec81f08cba71c45ab3b45480c0ac6a8329e5fff503486bffe15ac35c5663",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/task-preview/members.tsx",
+      "destination": "application/src/app/himjlean/app/task-preview/members.tsx",
+      "source_sha256": "d721793929543c157e8b229683bb746f5bd386e1b16cb8694cb699e46bc91739",
+      "prepared_sha256": "d721793929543c157e8b229683bb746f5bd386e1b16cb8694cb699e46bc91739",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/task-preview/preview.module.css",
+      "destination": "application/src/app/himjlean/app/task-preview/preview.module.css",
+      "source_sha256": "44fa2cf9a9031a78c6f04b6e8f229ab7336bf97088d2362b390fe7574e23c7ad",
+      "prepared_sha256": "44fa2cf9a9031a78c6f04b6e8f229ab7336bf97088d2362b390fe7574e23c7ad",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/task-preview/useTaskFeed.tsx",
+      "destination": "application/src/app/himjlean/app/task-preview/useTaskFeed.tsx",
+      "source_sha256": "1d6e025427601b94e60d1f47b0075d4a805964e8684b4b84dce274628803495e",
+      "prepared_sha256": "1d6e025427601b94e60d1f47b0075d4a805964e8684b4b84dce274628803495e",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/team/NewOrganisationButton.tsx",
+      "destination": "application/src/app/himjlean/app/team/NewOrganisationButton.tsx",
+      "source_sha256": "f38ad06e5aae1940638c7eb3ed4604c7c00a9a60d9929ea78d99bdf0d28743af",
+      "prepared_sha256": "f38ad06e5aae1940638c7eb3ed4604c7c00a9a60d9929ea78d99bdf0d28743af",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/team/RoleBadge.tsx",
+      "destination": "application/src/app/himjlean/app/team/RoleBadge.tsx",
+      "source_sha256": "a25180429301846a888a442c765e65f19e66a80b806774c8938b3c808d020925",
+      "prepared_sha256": "a25180429301846a888a442c765e65f19e66a80b806774c8938b3c808d020925",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/team/TeamSection.tsx",
+      "destination": "application/src/app/himjlean/app/team/TeamSection.tsx",
+      "source_sha256": "0dbaf4442341ad741fad101e26a1fd97e5bb84c74abbb1a5e8abb9116b7a5adf",
+      "prepared_sha256": "0dbaf4442341ad741fad101e26a1fd97e5bb84c74abbb1a5e8abb9116b7a5adf",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/team/actions.ts",
+      "destination": "application/src/app/himjlean/app/team/actions.ts",
+      "source_sha256": "2766fa6710634b51f2cd28403076fa0a269a25666828815e692bab374850ae4c",
+      "prepared_sha256": "2766fa6710634b51f2cd28403076fa0a269a25666828815e692bab374850ae4c",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/team/team.module.css",
+      "destination": "application/src/app/himjlean/app/team/team.module.css",
+      "source_sha256": "718a8a6ea81c1bdfa6b77fd47cbcedd9a984cc841a7c68502dd504011cda06bc",
+      "prepared_sha256": "718a8a6ea81c1bdfa6b77fd47cbcedd9a984cc841a7c68502dd504011cda06bc",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/app/workspace-data.ts",
+      "destination": "application/src/app/himjlean/app/workspace-data.ts",
+      "source_sha256": "e155a7f0a4ecceff3a6bb2ba5a07a689df93d793a71f39a4816bf853505cd902",
+      "prepared_sha256": "e155a7f0a4ecceff3a6bb2ba5a07a689df93d793a71f39a4816bf853505cd902",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/auth-actions.ts",
+      "destination": "application/src/app/himjlean/auth-actions.ts",
+      "source_sha256": "0186eb6317f9a33ae5ec582e6f055295d011e30be0bbda33b3afafb6adbf5efa",
+      "prepared_sha256": "0186eb6317f9a33ae5ec582e6f055295d011e30be0bbda33b3afafb6adbf5efa",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/auth/mcp/page.tsx",
+      "destination": "application/src/app/himjlean/auth/mcp/page.tsx",
+      "source_sha256": "e7471b8773ba29c895c1d12074654ca7056eea4ad7ab5c743c9134c92b393874",
+      "prepared_sha256": "e7471b8773ba29c895c1d12074654ca7056eea4ad7ab5c743c9134c92b393874",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/auth/retour/route.ts",
+      "destination": "application/src/app/himjlean/auth/retour/route.ts",
+      "source_sha256": "1c61a4421a2ccf846cb36e3ec708d2fe2b0f1dedc3c8a034d44787fe64cda781",
+      "prepared_sha256": "1c61a4421a2ccf846cb36e3ec708d2fe2b0f1dedc3c8a034d44787fe64cda781",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/connexion/LoginForm.tsx",
+      "destination": "application/src/app/himjlean/connexion/LoginForm.tsx",
+      "source_sha256": "edc8e1c643914dc951524e8b2aefedaef80e2435a4bab1fd919d63f895ded7cf",
+      "prepared_sha256": "edc8e1c643914dc951524e8b2aefedaef80e2435a4bab1fd919d63f895ded7cf",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/connexion/page.tsx",
+      "destination": "application/src/app/himjlean/connexion/page.tsx",
+      "source_sha256": "453ae32b92520c58028be503b2d1e67b8fdf840b664a3e3b8d02764cb39ba64a",
+      "prepared_sha256": "453ae32b92520c58028be503b2d1e67b8fdf840b664a3e3b8d02764cb39ba64a",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/controls.tsx",
+      "destination": "application/src/app/himjlean/controls.tsx",
+      "source_sha256": "e095244b0e12298d6aa94a9fefbf74aaab8ed640b423bafc8a222e8f81df57ff",
+      "prepared_sha256": "e095244b0e12298d6aa94a9fefbf74aaab8ed640b423bafc8a222e8f81df57ff",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/delete-dialog.module.css",
+      "destination": "application/src/app/himjlean/delete-dialog.module.css",
+      "source_sha256": "0512063a1088bd37578aab8386bac63ae59aa42645911e51cfc8adbf094a1ba0",
+      "prepared_sha256": "0512063a1088bd37578aab8386bac63ae59aa42645911e51cfc8adbf094a1ba0",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/documentation.module.css",
+      "destination": "application/src/app/himjlean/documentation.module.css",
+      "source_sha256": "08df7ea88d580d1b634e1c863924c8f4ddf4a25af486af0a633f7c2c7cc18a46",
+      "prepared_sha256": "08df7ea88d580d1b634e1c863924c8f4ddf4a25af486af0a633f7c2c7cc18a46",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/invitation/page.tsx",
+      "destination": "application/src/app/himjlean/invitation/page.tsx",
+      "source_sha256": "bc83c054947153c6872c3017cd0a77660c170e94e80df41d892fea414e364c81",
+      "prepared_sha256": "bc83c054947153c6872c3017cd0a77660c170e94e80df41d892fea414e364c81",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/ouvrir/route.ts",
+      "destination": "application/src/app/himjlean/ouvrir/route.ts",
+      "source_sha256": "e1b71b7ba5c1c44862acbae66eaeb552958fd90a26dce7e16784e28b2445e469",
+      "prepared_sha256": "e1b71b7ba5c1c44862acbae66eaeb552958fd90a26dce7e16784e28b2445e469",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/page.module.css",
+      "destination": "application/src/app/himjlean/page.module.css",
+      "source_sha256": "b6cff7985968292cf7b0a2b6cd3af51e622bded3da11b69e5b6ddb6e99b9972e",
+      "prepared_sha256": "b6cff7985968292cf7b0a2b6cd3af51e622bded3da11b69e5b6ddb6e99b9972e",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/page.tsx",
+      "destination": "application/src/app/himjlean/page.tsx",
+      "source_sha256": "e9b6984b1c2de758b38efacdd6a08b1c041dbcf3cb19a6a1885488e031f5546e",
+      "prepared_sha256": "e9b6984b1c2de758b38efacdd6a08b1c041dbcf3cb19a6a1885488e031f5546e",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/pending-store.ts",
+      "destination": "application/src/app/himjlean/pending-store.ts",
+      "source_sha256": "159ed8555d5cab8fff2a8930538398bfb6abfce35b3129b5158a1256ad9ba114",
+      "prepared_sha256": "159ed8555d5cab8fff2a8930538398bfb6abfce35b3129b5158a1256ad9ba114",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/himjlean/workspace.module.css",
+      "destination": "application/src/app/himjlean/workspace.module.css",
+      "source_sha256": "861b11072847c45f0e232a9e9ccae52206e106114e58504c2ace577f12982226",
+      "prepared_sha256": "861b11072847c45f0e232a9e9ccae52206e106114e58504c2ace577f12982226",
+      "adaptation": null
+    },
+    {
+      "source": "src/app/layout.tsx",
+      "destination": "application/src/app/layout.tsx",
+      "source_sha256": "fb750127b6edce71cb4c9504e271f4c7b507b6559920de0bde52faa9200d5310",
+      "prepared_sha256": "be32033707ae2b568f7101568aa5a804c8962353a01d3f027d526954c05498e0",
+      "adaptation": "Métadonnées de présentation himjlean ; description de conseil retirée. Aucune logique modifiée."
+    },
+    {
+      "source": "src/app/mcp/route.ts",
+      "destination": "application/src/app/mcp/route.ts",
+      "source_sha256": "dd4b5b15a9e970daf0d38a59958a378d491f2611e19b8a66b1284409a2c3e44d",
+      "prepared_sha256": "dd4b5b15a9e970daf0d38a59958a378d491f2611e19b8a66b1284409a2c3e44d",
+      "adaptation": null
+    },
+    {
+      "source": "src/components/buttons/AnimatedButton.tsx",
+      "destination": "application/src/components/buttons/AnimatedButton.tsx",
+      "source_sha256": "ab8207fe98bfa83a89b70261d1fb15b4b10ca64f22b84ebc5fe056463aaddcbb",
+      "prepared_sha256": "ab8207fe98bfa83a89b70261d1fb15b4b10ca64f22b84ebc5fe056463aaddcbb",
+      "adaptation": null
+    },
+    {
+      "source": "src/components/buttons/index.ts",
+      "destination": "application/src/components/buttons/index.ts",
+      "source_sha256": "3c6b66dad7c1a46508dff44cd7b4d7e96da899aa0448af9e6fa344831b778830",
+      "prepared_sha256": "3c6b66dad7c1a46508dff44cd7b4d7e96da899aa0448af9e6fa344831b778830",
+      "adaptation": null
+    },
+    {
+      "source": "src/components/buttons/primaryCtaTheme.ts",
+      "destination": "application/src/components/buttons/primaryCtaTheme.ts",
+      "source_sha256": "058682209f5c82776e6b1ec1151004af37e022ebbcea0306441dd297d9e94b69",
+      "prepared_sha256": "058682209f5c82776e6b1ec1151004af37e022ebbcea0306441dd297d9e94b69",
+      "adaptation": null
+    },
+    {
+      "source": "src/components/glass/GlassSurface.tsx",
+      "destination": "application/src/components/glass/GlassSurface.tsx",
+      "source_sha256": "40a7d66fd0eab73030b07cc1da48019864586c8fcea60bc6b4d33e88b24acd0d",
+      "prepared_sha256": "40a7d66fd0eab73030b07cc1da48019864586c8fcea60bc6b4d33e88b24acd0d",
+      "adaptation": null
+    },
+    {
+      "source": "src/components/icons/ActionIcon.tsx",
+      "destination": "application/src/components/icons/ActionIcon.tsx",
+      "source_sha256": "775339be8811eef97c02637dc1bf6914b3c7f9b4438c38bc406e3826e1bd1dbf",
+      "prepared_sha256": "775339be8811eef97c02637dc1bf6914b3c7f9b4438c38bc406e3826e1bd1dbf",
+      "adaptation": null
+    },
+    {
+      "source": "src/components/layout/PageWrapper.tsx",
+      "destination": "application/src/components/layout/PageWrapper.tsx",
+      "source_sha256": "ccaddfc336e95a376afb2b3964513dff6c6154f047983a4849fdc508d2ebead4",
+      "prepared_sha256": "ccaddfc336e95a376afb2b3964513dff6c6154f047983a4849fdc508d2ebead4",
+      "adaptation": null
+    },
+    {
+      "source": "src/components/layout/index.ts",
+      "destination": "application/src/components/layout/index.ts",
+      "source_sha256": "399ee7a2ba6993d09ce7780dc7bdd93a1ed9ec8dd842bb8364e927c12a7228b3",
+      "prepared_sha256": "399ee7a2ba6993d09ce7780dc7bdd93a1ed9ec8dd842bb8364e927c12a7228b3",
+      "adaptation": null
+    },
+    {
+      "source": "src/hooks/useLiquidGlassAction.ts",
+      "destination": "application/src/hooks/useLiquidGlassAction.ts",
+      "source_sha256": "24126b175f772f85f3963e4d02c81280eea6121ca18c54970bcc8717c45d2783",
+      "prepared_sha256": "24126b175f772f85f3963e4d02c81280eea6121ca18c54970bcc8717c45d2783",
+      "adaptation": null
+    },
+    {
+      "source": "src/hooks/useLiquidGlassButtonAnimation.ts",
+      "destination": "application/src/hooks/useLiquidGlassButtonAnimation.ts",
+      "source_sha256": "3c27d3fb15736cd959470d07aad777a564d23c5349e8e84900f0598cdc72d827",
+      "prepared_sha256": "3c27d3fb15736cd959470d07aad777a564d23c5349e8e84900f0598cdc72d827",
+      "adaptation": null
+    },
+    {
+      "source": "src/hooks/useLiquidGlassInteractionValues.ts",
+      "destination": "application/src/hooks/useLiquidGlassInteractionValues.ts",
+      "source_sha256": "46884ff2e204c9fa94a0c607bbab604b44db6f17620766b20d8c0596cf485c07",
+      "prepared_sha256": "46884ff2e204c9fa94a0c607bbab604b44db6f17620766b20d8c0596cf485c07",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/cadrage-interview.ts",
+      "destination": "application/src/lib/himjlean/cadrage-interview.ts",
+      "source_sha256": "335f0ecf36f255523d787836eeb211fe1f2b53ce1217a80bdc0b2be50ce4ffce",
+      "prepared_sha256": "335f0ecf36f255523d787836eeb211fe1f2b53ce1217a80bdc0b2be50ce4ffce",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/cadrage.ts",
+      "destination": "application/src/lib/himjlean/cadrage.ts",
+      "source_sha256": "589d52d3e1bc20e20fd21a5a82d58749c56f3c7de1303497612e59fe9ab62f53",
+      "prepared_sha256": "589d52d3e1bc20e20fd21a5a82d58749c56f3c7de1303497612e59fe9ab62f53",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/confirm.ts",
+      "destination": "application/src/lib/himjlean/confirm.ts",
+      "source_sha256": "111e0c708f35bc42d9a7f7ae3f1e68783c1a6c81d7f8c830b131c125ad54ce0c",
+      "prepared_sha256": "111e0c708f35bc42d9a7f7ae3f1e68783c1a6c81d7f8c830b131c125ad54ce0c",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/documentation.ts",
+      "destination": "application/src/lib/himjlean/documentation.ts",
+      "source_sha256": "12f7404096e727fdea4d23d381b5d7a92b3247208772171a30931d98114caf25",
+      "prepared_sha256": "12f7404096e727fdea4d23d381b5d7a92b3247208772171a30931d98114caf25",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/install-config.ts",
+      "destination": "application/src/lib/himjlean/install-config.ts",
+      "source_sha256": "0503aa090901350bd931d82a3edc1c54eb7bc9288a593fad5215d9701bed488a",
+      "prepared_sha256": "d9ffd2f916c379259251597b1e044ccadea1a1234e5e1ed34de9c1ac10ae9309",
+      "adaptation": "Imports des exemples existants à la racine du dépôt regroupé. Référence de dépôt préparée pour himj69/himjlean."
+    },
+    {
+      "source": "src/lib/himjlean/installation.ts",
+      "destination": "application/src/lib/himjlean/installation.ts",
+      "source_sha256": "bd4b49db890489e8011cfc77a088a2a9a6024763540c5a4f6a7adaf3b03ef7de",
+      "prepared_sha256": "bd4b49db890489e8011cfc77a088a2a9a6024763540c5a4f6a7adaf3b03ef7de",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/invitation-email.ts",
+      "destination": "application/src/lib/himjlean/invitation-email.ts",
+      "source_sha256": "2ba57790f3d8c26b6f5a6cfb1812f016d97236c5e8f3aa3ca45b41d8ae732ac1",
+      "prepared_sha256": "2ba57790f3d8c26b6f5a6cfb1812f016d97236c5e8f3aa3ca45b41d8ae732ac1",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-cadrage.ts",
+      "destination": "application/src/lib/himjlean/mcp-cadrage.ts",
+      "source_sha256": "e722661187e6f0929e7897bdab418ad22e9698631b0758e75f4e714ddc827a80",
+      "prepared_sha256": "e722661187e6f0929e7897bdab418ad22e9698631b0758e75f4e714ddc827a80",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-client-states.ts",
+      "destination": "application/src/lib/himjlean/mcp-client-states.ts",
+      "source_sha256": "24462d9cf808ffcbe1a502decfbe2f725bfac410cb26baa5cbb7c408a51b4a80",
+      "prepared_sha256": "24462d9cf808ffcbe1a502decfbe2f725bfac410cb26baa5cbb7c408a51b4a80",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-config.ts",
+      "destination": "application/src/lib/himjlean/mcp-config.ts",
+      "source_sha256": "231d693fc571a9ccc113b76a49e4e0631f62316638553ef1d0c17316478eddf7",
+      "prepared_sha256": "231d693fc571a9ccc113b76a49e4e0631f62316638553ef1d0c17316478eddf7",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-conversation.ts",
+      "destination": "application/src/lib/himjlean/mcp-conversation.ts",
+      "source_sha256": "da7b2d9e9129162aff31780fe5a1db87f68c2f75572311c8ce3b6ccfe92dc0a9",
+      "prepared_sha256": "da7b2d9e9129162aff31780fe5a1db87f68c2f75572311c8ce3b6ccfe92dc0a9",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-notice-tools.ts",
+      "destination": "application/src/lib/himjlean/mcp-notice-tools.ts",
+      "source_sha256": "720e3267ef9c4c62f2d0be19536e063011db1b26156fc229a464763e93c69f84",
+      "prepared_sha256": "720e3267ef9c4c62f2d0be19536e063011db1b26156fc229a464763e93c69f84",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-notices.ts",
+      "destination": "application/src/lib/himjlean/mcp-notices.ts",
+      "source_sha256": "5a2c6b4ba1f9249f2280da686319937fdf3276a851dceb29208ff4c5a55c667f",
+      "prepared_sha256": "5a2c6b4ba1f9249f2280da686319937fdf3276a851dceb29208ff4c5a55c667f",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-request.ts",
+      "destination": "application/src/lib/himjlean/mcp-request.ts",
+      "source_sha256": "46a33c580c9719762ffda6884b961dae4ea882a0a3c99a46c65d761b8d3c8ebb",
+      "prepared_sha256": "46a33c580c9719762ffda6884b961dae4ea882a0a3c99a46c65d761b8d3c8ebb",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-team.ts",
+      "destination": "application/src/lib/himjlean/mcp-team.ts",
+      "source_sha256": "447ffb302fcc2d2237fc94b3bc4e621ac7e099fbce736b9ac35ca983039a5caf",
+      "prepared_sha256": "447ffb302fcc2d2237fc94b3bc4e621ac7e099fbce736b9ac35ca983039a5caf",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-tools.ts",
+      "destination": "application/src/lib/himjlean/mcp-tools.ts",
+      "source_sha256": "a15282cbf65f1cb301ca1c01a9846913af740af627eb485be32e9ce2de96848b",
+      "prepared_sha256": "a15282cbf65f1cb301ca1c01a9846913af740af627eb485be32e9ce2de96848b",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/mcp-versions.ts",
+      "destination": "application/src/lib/himjlean/mcp-versions.ts",
+      "source_sha256": "8432f9d5c9600a37a2c5b9d3b84a73a2f5e463a93612b48aacaf9a2c08ca6885",
+      "prepared_sha256": "59027f48de73330d18c415b7db1fd6657cedb452787fb0e7bb8b1b567a2d43d2",
+      "adaptation": "Référence de dépôt préparée pour himj69/himjlean."
+    },
+    {
+      "source": "src/lib/himjlean/paths.ts",
+      "destination": "application/src/lib/himjlean/paths.ts",
+      "source_sha256": "f7d222b601a1722faa96ab61a584efe6cf12727f1f67edef032bc3cf9d67c133",
+      "prepared_sha256": "f7d222b601a1722faa96ab61a584efe6cf12727f1f67edef032bc3cf9d67c133",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/priorities.ts",
+      "destination": "application/src/lib/himjlean/priorities.ts",
+      "source_sha256": "fcd85f5e75b27061719f87da0c1cc93ff293a4c987a83e0cc968559b3feb2b37",
+      "prepared_sha256": "fcd85f5e75b27061719f87da0c1cc93ff293a4c987a83e0cc968559b3feb2b37",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/roles.ts",
+      "destination": "application/src/lib/himjlean/roles.ts",
+      "source_sha256": "391882a76cd128f214a5c02994f7bb29198a8401b0ce3e99a76fcdb30ea25fbe",
+      "prepared_sha256": "391882a76cd128f214a5c02994f7bb29198a8401b0ce3e99a76fcdb30ea25fbe",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/supabase-config.ts",
+      "destination": "application/src/lib/himjlean/supabase-config.ts",
+      "source_sha256": "3e919ddfe89b9b41b5a47bd6ae571f298da6ff52586c6ea69df3c004081515c6",
+      "prepared_sha256": "3e919ddfe89b9b41b5a47bd6ae571f298da6ff52586c6ea69df3c004081515c6",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/supabase.ts",
+      "destination": "application/src/lib/himjlean/supabase.ts",
+      "source_sha256": "0164038df4db1dba0aaf8316dc6429e63792a8faac7e1e0aef98215abdfb02fb",
+      "prepared_sha256": "0164038df4db1dba0aaf8316dc6429e63792a8faac7e1e0aef98215abdfb02fb",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/himjlean/workspace-destination.ts",
+      "destination": "application/src/lib/himjlean/workspace-destination.ts",
+      "source_sha256": "909350786b0fbad65a96158ca56d4f9389a23a93fa841e0350d0c7718794c0ef",
+      "prepared_sha256": "909350786b0fbad65a96158ca56d4f9389a23a93fa841e0350d0c7718794c0ef",
+      "adaptation": null
+    },
+    {
+      "source": "src/lib/site.ts",
+      "destination": "application/src/lib/site.ts",
+      "source_sha256": "945e802458888f4247c2b5542cd2c26cf432791e8066722c6c0c34cc39e54527",
+      "prepared_sha256": "fbbf9989bd83d09aa7b94d0b6c29ee59c4306b964165130c382b1b4359512e37",
+      "adaptation": "Origine du service conservée ; liste inutilisée des pages de conseil retirée."
+    },
+    {
+      "source": "src/proxy.ts",
+      "destination": "application/src/proxy.ts",
+      "source_sha256": "bbc9bf5e09dd2920db569e1f10011d09cf4da1d6163e995f42be9420728215a2",
+      "prepared_sha256": "bbc9bf5e09dd2920db569e1f10011d09cf4da1d6163e995f42be9420728215a2",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/config.toml",
+      "destination": "application/supabase/config.toml",
+      "source_sha256": "3d8ee1a272b7c453caa7a0c47efb40af7e2f79a43089ebfe12f39e3979faf276",
+      "prepared_sha256": "3d8ee1a272b7c453caa7a0c47efb40af7e2f79a43089ebfe12f39e3979faf276",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261108010000_himjlean_workspace.sql",
+      "destination": "application/supabase/migrations/20261108010000_himjlean_workspace.sql",
+      "source_sha256": "1f0879bf314d4647cc0d61cccbe89639fbf8abb82359ad97e0eaad8fb2323142",
+      "prepared_sha256": "1f0879bf314d4647cc0d61cccbe89639fbf8abb82359ad97e0eaad8fb2323142",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261108020000_himjlean_tasks.sql",
+      "destination": "application/supabase/migrations/20261108020000_himjlean_tasks.sql",
+      "source_sha256": "ceead0dde49bdb018d576fa613024dd8037464c04e6c45b04d7aac53e71e65a0",
+      "prepared_sha256": "ceead0dde49bdb018d576fa613024dd8037464c04e6c45b04d7aac53e71e65a0",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261108030000_himjlean_cadrage.sql",
+      "destination": "application/supabase/migrations/20261108030000_himjlean_cadrage.sql",
+      "source_sha256": "8520353b07d841c7f960901a143a8c68d0e7f4774b7d282b33891c077ce32e9a",
+      "prepared_sha256": "8520353b07d841c7f960901a143a8c68d0e7f4774b7d282b33891c077ce32e9a",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261108040000_himjlean_mcp_read.sql",
+      "destination": "application/supabase/migrations/20261108040000_himjlean_mcp_read.sql",
+      "source_sha256": "06a427a180f9321da1e10a059b279d8d1c1e1791f7d33d3c68676050d80bc6d7",
+      "prepared_sha256": "06a427a180f9321da1e10a059b279d8d1c1e1791f7d33d3c68676050d80bc6d7",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261108190000_himjlean_cadrage_horizons.sql",
+      "destination": "application/supabase/migrations/20261108190000_himjlean_cadrage_horizons.sql",
+      "source_sha256": "b772b16545283da3bdc8d3875d5aabd15b9630ae48d8ece28e0c8bcc41f74e5d",
+      "prepared_sha256": "b772b16545283da3bdc8d3875d5aabd15b9630ae48d8ece28e0c8bcc41f74e5d",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261108191000_himjlean_mcp_token_hook.sql",
+      "destination": "application/supabase/migrations/20261108191000_himjlean_mcp_token_hook.sql",
+      "source_sha256": "4bda2d5b3d6e1204c09dd7f91e4dd0d86350e11fe0e3199f964d25297f344678",
+      "prepared_sha256": "4bda2d5b3d6e1204c09dd7f91e4dd0d86350e11fe0e3199f964d25297f344678",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261112090000_himjlean_followup_from_dev.sql",
+      "destination": "application/supabase/migrations/20261112090000_himjlean_followup_from_dev.sql",
+      "source_sha256": "66753b8346ff2e1715fc7ce1ddaa7d36e8ec0d63b699ffd19a5138d308ea23f1",
+      "prepared_sha256": "66753b8346ff2e1715fc7ce1ddaa7d36e8ec0d63b699ffd19a5138d308ea23f1",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261113090000_himjlean_delete.sql",
+      "destination": "application/supabase/migrations/20261113090000_himjlean_delete.sql",
+      "source_sha256": "ca32364e33c2640b984021515f9cd5c6af651545282317c2809e7681efe96b9c",
+      "prepared_sha256": "ca32364e33c2640b984021515f9cd5c6af651545282317c2809e7681efe96b9c",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261113140000_himjlean_mcp_browse.sql",
+      "destination": "application/supabase/migrations/20261113140000_himjlean_mcp_browse.sql",
+      "source_sha256": "7c23334a394767d5edf50895a5e0b3c7cbca3d8eacb3c23d1591ba8ce2fdd123",
+      "prepared_sha256": "7c23334a394767d5edf50895a5e0b3c7cbca3d8eacb3c23d1591ba8ce2fdd123",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261113150000_himjlean_mcp_write.sql",
+      "destination": "application/supabase/migrations/20261113150000_himjlean_mcp_write.sql",
+      "source_sha256": "569dbee6d3e17ce310098b149f63812a374e87e96765ef85dd1b66f067c7340e",
+      "prepared_sha256": "569dbee6d3e17ce310098b149f63812a374e87e96765ef85dd1b66f067c7340e",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261113151000_himjlean_mcp_create_default.sql",
+      "destination": "application/supabase/migrations/20261113151000_himjlean_mcp_create_default.sql",
+      "source_sha256": "9a73463eac33d80a16e5f82023062e15e243f5cb45f2305cea991b46a4247799",
+      "prepared_sha256": "9a73463eac33d80a16e5f82023062e15e243f5cb45f2305cea991b46a4247799",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261113160000_himjlean_mcp_edit.sql",
+      "destination": "application/supabase/migrations/20261113160000_himjlean_mcp_edit.sql",
+      "source_sha256": "1140cf75ff9ad40bed031444e4d7333af5ab47b62ceb03ee5a1644e0b0c90b51",
+      "prepared_sha256": "1140cf75ff9ad40bed031444e4d7333af5ab47b62ceb03ee5a1644e0b0c90b51",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261114090000_himjlean_mcp_cadrage.sql",
+      "destination": "application/supabase/migrations/20261114090000_himjlean_mcp_cadrage.sql",
+      "source_sha256": "e1c42cf1e54d8bf5d2d009870494631ee689205b43542be3bbd17348f748aaa9",
+      "prepared_sha256": "e1c42cf1e54d8bf5d2d009870494631ee689205b43542be3bbd17348f748aaa9",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261114230000_himjlean_mcp_similar_prefix.sql",
+      "destination": "application/supabase/migrations/20261114230000_himjlean_mcp_similar_prefix.sql",
+      "source_sha256": "ce23ce38bcd9ce51edd3a9df97d163c3d9cad2bafcc1d8794184fd4dc02d5857",
+      "prepared_sha256": "ce23ce38bcd9ce51edd3a9df97d163c3d9cad2bafcc1d8794184fd4dc02d5857",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261114231000_himjlean_mcp_bad_cursor.sql",
+      "destination": "application/supabase/migrations/20261114231000_himjlean_mcp_bad_cursor.sql",
+      "source_sha256": "eea6ebc77c3041a4f9c9608abce69e88245b8dab32c5b7b2dca10f39ee8b2135",
+      "prepared_sha256": "eea6ebc77c3041a4f9c9608abce69e88245b8dab32c5b7b2dca10f39ee8b2135",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261115090000_himjlean_mcp_conversation.sql",
+      "destination": "application/supabase/migrations/20261115090000_himjlean_mcp_conversation.sql",
+      "source_sha256": "80915bbfcb0c4d4035e77e57fa01e8d16e9548abd97d43aab7ad573721d4c83f",
+      "prepared_sha256": "80915bbfcb0c4d4035e77e57fa01e8d16e9548abd97d43aab7ad573721d4c83f",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261115120000_himjlean_mcp_versions.sql",
+      "destination": "application/supabase/migrations/20261115120000_himjlean_mcp_versions.sql",
+      "source_sha256": "fb7d295fb067f55f6d51da7d0a3c1e87367c2d5427395c5556cd0a4f5e96f668",
+      "prepared_sha256": "fb7d295fb067f55f6d51da7d0a3c1e87367c2d5427395c5556cd0a4f5e96f668",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261116080000_himjlean_mcp_prod_clients.sql",
+      "destination": "application/supabase/migrations/20261116080000_himjlean_mcp_prod_clients.sql",
+      "source_sha256": "80fada320f20f4149a01b48cf4ff5e1b2b1877334353053fa09fc5d76bc24d93",
+      "prepared_sha256": "80fada320f20f4149a01b48cf4ff5e1b2b1877334353053fa09fc5d76bc24d93",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261121100000_himjlean_members.sql",
+      "destination": "application/supabase/migrations/20261121100000_himjlean_members.sql",
+      "source_sha256": "95739e1b8419b260f51ac187b76aa5a899eea8f9955bcde779dd82526be5ff2f",
+      "prepared_sha256": "95739e1b8419b260f51ac187b76aa5a899eea8f9955bcde779dd82526be5ff2f",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261121101000_himjlean_notifications.sql",
+      "destination": "application/supabase/migrations/20261121101000_himjlean_notifications.sql",
+      "source_sha256": "312094e3fbd92d64a991c420d1f6eb6ee6cf45e8f8481929f23c7c4d1ffe2007",
+      "prepared_sha256": "312094e3fbd92d64a991c420d1f6eb6ee6cf45e8f8481929f23c7c4d1ffe2007",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261121102000_himjlean_team.sql",
+      "destination": "application/supabase/migrations/20261121102000_himjlean_team.sql",
+      "source_sha256": "342fd2dd48f9634d3a453bcaa89599609402bc2f9b499c5a27d69cc22db4a9aa",
+      "prepared_sha256": "342fd2dd48f9634d3a453bcaa89599609402bc2f9b499c5a27d69cc22db4a9aa",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261121103000_himjlean_cadrage_suggestions.sql",
+      "destination": "application/supabase/migrations/20261121103000_himjlean_cadrage_suggestions.sql",
+      "source_sha256": "e3ae48243a347e50ab9a9ccda2d2d1e34f22f8648640aae0705eed1bfe34b26a",
+      "prepared_sha256": "e3ae48243a347e50ab9a9ccda2d2d1e34f22f8648640aae0705eed1bfe34b26a",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261121104000_himjlean_task_roles.sql",
+      "destination": "application/supabase/migrations/20261121104000_himjlean_task_roles.sql",
+      "source_sha256": "fae60b8ee2170ef302b87001366f7fc123d37ca16a0b266aa790a01cf480cdd2",
+      "prepared_sha256": "fae60b8ee2170ef302b87001366f7fc123d37ca16a0b266aa790a01cf480cdd2",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261122090000_himjlean_mcp_team.sql",
+      "destination": "application/supabase/migrations/20261122090000_himjlean_mcp_team.sql",
+      "source_sha256": "32b101e027c279ad2e18717a013b39e4f26c773d51c1351f7f66b1901eafdf97",
+      "prepared_sha256": "32b101e027c279ad2e18717a013b39e4f26c773d51c1351f7f66b1901eafdf97",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/migrations/20261122100000_himjlean_mcp_invitation_roles.sql",
+      "destination": "application/supabase/migrations/20261122100000_himjlean_mcp_invitation_roles.sql",
+      "source_sha256": "8e6c4ee70c45530c360bb4c7a8cc9d5191a9097f95d4de75b5f60c3f204cc9cf",
+      "prepared_sha256": "8e6c4ee70c45530c360bb4c7a8cc9d5191a9097f95d4de75b5f60c3f204cc9cf",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/templates/himjlean-link.html",
+      "destination": "application/supabase/templates/himjlean-link.html",
+      "source_sha256": "cd6094f46567f3bf92615b4f695d8a711aa504aa06d6f43a2efee86fdca97d78",
+      "prepared_sha256": "cd6094f46567f3bf92615b4f695d8a711aa504aa06d6f43a2efee86fdca97d78",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/tests/himjlean_delete.sql",
+      "destination": "application/supabase/tests/himjlean_delete.sql",
+      "source_sha256": "4061edcabcc092b7be02dc361c7b10cba98c1dc70b8ad8850c9dca8e39f5cc49",
+      "prepared_sha256": "4061edcabcc092b7be02dc361c7b10cba98c1dc70b8ad8850c9dca8e39f5cc49",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/tests/himjlean_mcp_cadrage.sql",
+      "destination": "application/supabase/tests/himjlean_mcp_cadrage.sql",
+      "source_sha256": "eb283ea97f0f68f53d0b7ad00296e20241045c2f3fe9924d3f3e76d2d807396c",
+      "prepared_sha256": "eb283ea97f0f68f53d0b7ad00296e20241045c2f3fe9924d3f3e76d2d807396c",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/tests/himjlean_mcp_read.sql",
+      "destination": "application/supabase/tests/himjlean_mcp_read.sql",
+      "source_sha256": "799a3ad79f527d05b946e46d1ba3ef5bd38ea87b674b8d67934991786cf267a9",
+      "prepared_sha256": "799a3ad79f527d05b946e46d1ba3ef5bd38ea87b674b8d67934991786cf267a9",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/tests/himjlean_mcp_tasks.sql",
+      "destination": "application/supabase/tests/himjlean_mcp_tasks.sql",
+      "source_sha256": "06f6ffc79dad88655a3f3426bd7325daf1fd2ad4f83152b2dc485bc28ede1458",
+      "prepared_sha256": "06f6ffc79dad88655a3f3426bd7325daf1fd2ad4f83152b2dc485bc28ede1458",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/tests/himjlean_mcp_team.sql",
+      "destination": "application/supabase/tests/himjlean_mcp_team.sql",
+      "source_sha256": "4ed3aa77d94d06b8f081bee5ed85dee1ac9b68b91832f149f149035638798175",
+      "prepared_sha256": "4ed3aa77d94d06b8f081bee5ed85dee1ac9b68b91832f149f149035638798175",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/tests/himjlean_mcp_versions.sql",
+      "destination": "application/supabase/tests/himjlean_mcp_versions.sql",
+      "source_sha256": "d54e94b7e7f51346583f238cdd6c32e0a9e009469e9c3e772ebe3a94ac0a69de",
+      "prepared_sha256": "d54e94b7e7f51346583f238cdd6c32e0a9e009469e9c3e772ebe3a94ac0a69de",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/tests/himjlean_v2_organisations.sql",
+      "destination": "application/supabase/tests/himjlean_v2_organisations.sql",
+      "source_sha256": "03f4a114b2a5442222a520b45630aa7f47db98864bbaec591798261848ceafa8",
+      "prepared_sha256": "03f4a114b2a5442222a520b45630aa7f47db98864bbaec591798261848ceafa8",
+      "adaptation": null
+    },
+    {
+      "source": "supabase/tests/himjlean_v2_team.sql",
+      "destination": "application/supabase/tests/himjlean_v2_team.sql",
+      "source_sha256": "e8757098ca75b40e3e68679463cf07cd308f12e0517ff143d89989820fa59755",
+      "prepared_sha256": "e8757098ca75b40e3e68679463cf07cd308f12e0517ff143d89989820fa59755",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-cadrage-interview.spec.ts",
+      "destination": "application/tests/unit/himjlean-cadrage-interview.spec.ts",
+      "source_sha256": "54042fff5a6c21cc34d495d90d550b73bf6de492417d5917aa2ab026f63955ca",
+      "prepared_sha256": "54042fff5a6c21cc34d495d90d550b73bf6de492417d5917aa2ab026f63955ca",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-cadrage-prompt.spec.ts",
+      "destination": "application/tests/unit/himjlean-cadrage-prompt.spec.ts",
+      "source_sha256": "0408e7d4004a3f6317a5aa7baef877147b2057a360b26a3b74a83ca6422ffd90",
+      "prepared_sha256": "0408e7d4004a3f6317a5aa7baef877147b2057a360b26a3b74a83ca6422ffd90",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-cadrage.spec.ts",
+      "destination": "application/tests/unit/himjlean-cadrage.spec.ts",
+      "source_sha256": "bd92fcddd39e6d97d0c5e6db21bfb313129ed3005c01456b0ee6845cfc9d5632",
+      "prepared_sha256": "bd92fcddd39e6d97d0c5e6db21bfb313129ed3005c01456b0ee6845cfc9d5632",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-delete.spec.ts",
+      "destination": "application/tests/unit/himjlean-delete.spec.ts",
+      "source_sha256": "f1762546cf55af4691a4754464ae0b95eabe733de53a9543b9910baf0ae19c0d",
+      "prepared_sha256": "f1762546cf55af4691a4754464ae0b95eabe733de53a9543b9910baf0ae19c0d",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-documentation.spec.ts",
+      "destination": "application/tests/unit/himjlean-documentation.spec.ts",
+      "source_sha256": "e12a11a10e33d6e651db86e46536749a18be485c112dc366c79d9ba8a83e570e",
+      "prepared_sha256": "e12a11a10e33d6e651db86e46536749a18be485c112dc366c79d9ba8a83e570e",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-followup.spec.ts",
+      "destination": "application/tests/unit/himjlean-followup.spec.ts",
+      "source_sha256": "4c3ce901dfabffe479aa326a1215131a247fc9a43278d5dd5e805790a5ad7406",
+      "prepared_sha256": "4c3ce901dfabffe479aa326a1215131a247fc9a43278d5dd5e805790a5ad7406",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-integration.spec.ts",
+      "destination": "application/tests/unit/himjlean-integration.spec.ts",
+      "source_sha256": "b13cdaced38da1c9d11567459e89477a21e1db1abf50513d43fcbc719d35b526",
+      "prepared_sha256": "b13cdaced38da1c9d11567459e89477a21e1db1abf50513d43fcbc719d35b526",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-invitation-email.spec.ts",
+      "destination": "application/tests/unit/himjlean-invitation-email.spec.ts",
+      "source_sha256": "25d9abbad4309eda5a0dee2112879c4ce71be27e9357075483b381fde37a142f",
+      "prepared_sha256": "25d9abbad4309eda5a0dee2112879c4ce71be27e9357075483b381fde37a142f",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-mcp-clients.spec.ts",
+      "destination": "application/tests/unit/himjlean-mcp-clients.spec.ts",
+      "source_sha256": "3efd0c55deaccc70a17bd5243fdc1bb23ccbb81ab5e023df5111de2482cfc9be",
+      "prepared_sha256": "3efd0c55deaccc70a17bd5243fdc1bb23ccbb81ab5e023df5111de2482cfc9be",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-mcp-config.spec.ts",
+      "destination": "application/tests/unit/himjlean-mcp-config.spec.ts",
+      "source_sha256": "1d76db28245ef917905f424292ed30ba0dbac351ef76be742f8c9c7899f566e3",
+      "prepared_sha256": "1d76db28245ef917905f424292ed30ba0dbac351ef76be742f8c9c7899f566e3",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-mcp-conversation.spec.ts",
+      "destination": "application/tests/unit/himjlean-mcp-conversation.spec.ts",
+      "source_sha256": "ef05968c615d63f9298da4f623a19395baef3eeac947fa50704793b7c0882160",
+      "prepared_sha256": "ef05968c615d63f9298da4f623a19395baef3eeac947fa50704793b7c0882160",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-mcp-notices.spec.ts",
+      "destination": "application/tests/unit/himjlean-mcp-notices.spec.ts",
+      "source_sha256": "dedbec6bf54cc5799ccb8fc59f832e7aded77603e74cf8b1377054fe5e238a1c",
+      "prepared_sha256": "dedbec6bf54cc5799ccb8fc59f832e7aded77603e74cf8b1377054fe5e238a1c",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-mcp-priorities.spec.ts",
+      "destination": "application/tests/unit/himjlean-mcp-priorities.spec.ts",
+      "source_sha256": "634e7c16ddd06916e8a318b9eafc83ea7bf9a0c9962d3a15e947a95cbcb94411",
+      "prepared_sha256": "634e7c16ddd06916e8a318b9eafc83ea7bf9a0c9962d3a15e947a95cbcb94411",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-mcp-refusals.spec.ts",
+      "destination": "application/tests/unit/himjlean-mcp-refusals.spec.ts",
+      "source_sha256": "31dc00fa4455854f0968194d1370c1cfc41900c76dfba2e0197be11aa29e8fc1",
+      "prepared_sha256": "31dc00fa4455854f0968194d1370c1cfc41900c76dfba2e0197be11aa29e8fc1",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-mcp-request.spec.ts",
+      "destination": "application/tests/unit/himjlean-mcp-request.spec.ts",
+      "source_sha256": "305d44eee02cb14d1125e2861728adb98ccfa349cc24eb693a84a14f1ab4d7cc",
+      "prepared_sha256": "305d44eee02cb14d1125e2861728adb98ccfa349cc24eb693a84a14f1ab4d7cc",
+      "adaptation": null
+    },
+    {
+      "source": "tests/unit/himjlean-plugin.spec.ts",
+      "destination": "application/tests/unit/himjlean-plugin.spec.ts",
+      "source_sha256": "a872ed6fffd94fc48f64f031556e593b61bef95945510bfcd38e6645fb88e2cf",
+      "prepared_sha256": "da2c64fb77cffea1ba75f75731a9613af56c489355916ad75d52be0be678007a",
+      "adaptation": "Tests des manifestes existants à la racine du dépôt regroupé."
+    },
+    {
+      "source": "tsconfig.json",
+      "destination": "application/tsconfig.json",
+      "source_sha256": "5c51df4c59f4510d8c7dadf07a5c32132228826a3b331da5e286207b4df7ef9c",
+      "prepared_sha256": "5c51df4c59f4510d8c7dadf07a5c32132228826a3b331da5e286207b4df7ef9c",
+      "adaptation": null
+    }
+  ],
+  "dependency_correction": {
+    "checked_at_utc": "2026-12-20T14:25:47+00:00",
+    "base_preparation_commit": "f5edb8a300aad44ccf75ac6f3c032e8a6bf3fea2",
+    "npm_audit_full_findings": 0,
+    "npm_audit_runtime_findings": 0,
+    "note": "Les corrections du lockfile concernent cette copie uniquement ; la production reste à sa référence source."
+  }
+}

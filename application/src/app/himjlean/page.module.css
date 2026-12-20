@@ -1,0 +1,227 @@
+.page {
+  min-height: 100dvh;
+  background: var(--color-hero-bottom);
+  color: var(--color-cold-white);
+  /* Page produit : le violet pastel de l'espace remplace le rose de la vitrine. */
+  --color-landing-primary-background: #c3a3e0;
+  --color-landing-primary-foreground: #100f11;
+  --color-landing-primary-border: rgba(195, 163, 224, 0.45);
+  --color-landing-primary-highlight: rgba(255, 255, 255, 0.28);
+}
+
+.page ::selection {
+  background: rgba(195, 163, 224, 0.4);
+  color: #f7f7fa;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  padding-block: var(--header-top);
+}
+
+.stickyHeader {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--color-hero-bottom);
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 8px;
+}
+
+.wordmark {
+  font-size: clamp(20px, 2.5vw, 30px);
+  font-weight: 750;
+  letter-spacing: -0.045em;
+}
+
+.navigation {
+  display: flex;
+  height: var(--header-height);
+  align-items: center;
+  padding: var(--header-inner-gutter);
+  border: 1px solid var(--color-header-border);
+  border-radius: var(--header-radius);
+}
+
+.navigation > *,
+.connection {
+  display: inline-grid;
+  min-height: var(--header-compact-cta-height);
+  place-items: center;
+  padding-inline: 17px;
+  border-radius: var(--header-radius);
+  font-size: var(--header-font-size);
+  font-weight: 600;
+}
+
+.navigation a > span:first-child {
+  background: transparent;
+  border-color: transparent;
+}
+.navigation .current > span:first-child, .navigation a:hover > span:first-child {
+  background: color-mix(in srgb, var(--color-cold-white) 13%, var(--color-hero-bottom));
+}
+
+.navigation a:not(.current),
+.connection {
+  color: var(--color-muted-white);
+}
+
+.connection {
+  justify-self: end;
+  min-width: 110px;
+  padding-inline: 17px !important;
+  transition: filter 140ms ease-out;
+}
+
+.connection:hover {
+  filter: brightness(1.18);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  min-height: calc(100svh - var(--header-height) - var(--header-top) * 2);
+  align-items: center;
+  gap: clamp(24px, 4vw, 64px);
+  padding-block: clamp(36px, 7vw, 100px);
+}
+
+.intro h1 {
+  margin: 0;
+  font-size: clamp(28px, 3vw, 44px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.points {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0 8px;
+  padding: 0;
+  list-style: none;
+  color: var(--color-muted-white);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.points strong {
+  color: var(--color-cold-white);
+  font-weight: 650;
+}
+
+.highlight {
+  color: var(--color-landing-primary-background);
+}
+
+.trial {
+  max-width: 420px;
+}
+
+.preview {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1400 / 580;
+  margin: 0;
+}
+
+.previewImage {
+  object-fit: contain;
+}
+
+.hero, .installation {
+  scroll-margin-top: calc(var(--header-height) + var(--header-top) * 2);
+}
+.hero:focus, .installation:focus { outline: none; }
+
+.installation {
+  max-width: 54rem;
+  margin-inline: auto;
+  padding-block: clamp(2.25rem, 4vw, 4.5rem);
+  border-top: 1px solid var(--color-header-border);
+  text-align: start;
+}
+.installation h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 720;
+  line-height: 1.1;
+  letter-spacing: -.035em;
+}
+.installation p { text-align: start; line-height: 1.6; }
+.installIntro, .installMeta { color: var(--color-muted-white); }
+.installIntro { max-width: 66ch; margin: 1rem 0 1.75rem; }
+.agentPicker { display: flex; flex-wrap: wrap; gap: .5rem; }
+.agentPicker button { min-height: 44px; }
+.agentPicker button[aria-pressed="true"] > span:first-child {
+  border-color: var(--color-landing-primary-background);
+  background: color-mix(in srgb, var(--color-landing-primary-background) 16%, var(--color-hero-bottom));
+}
+.installPanel {
+  margin-top: 1rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--color-header-border);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--color-cold-white) 5%, var(--color-hero-bottom));
+}
+.installPanel h3 { margin: 0; font-size: 1.3rem; }
+.beta { margin-left: .45rem; color: var(--color-muted-white); font-size: .78rem; vertical-align: middle; }
+.installSteps { display: grid; list-style: decimal; gap: 1.5rem; padding-left: 1.4rem; margin: 1.3rem 0 1.6rem; }
+.installSteps li { min-width: 0; padding-left: .25rem; }
+.installSteps li::marker { color: var(--color-landing-primary-background); font-weight: 650; }
+.installSteps p { margin: .4rem 0; }
+.installCode {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-block: .65rem;
+  padding: .5rem;
+  border: 1px solid var(--color-header-border);
+  border-radius: 10px;
+  background: var(--color-hero-bottom);
+}
+.installCode pre { min-width: 0; flex: 1; overflow: auto; margin: 0; padding: .6rem; font-size: .83rem; line-height: 1.6; }
+.installCode button { flex: none; }
+.advanced:not([hidden]) { margin-top: 1.5rem; padding-top: .5rem; border-top: 1px solid var(--color-header-border); }
+.advanced h4 { margin-bottom: .4rem; font-weight: 700; }
+.advanced .skillHeading { margin-top: 1.5rem; padding-top: .5rem; border-top: 1px solid var(--color-header-border); }
+.advanced p { margin-top: 0; }
+
+@media (max-width: 55rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: auto;
+  }
+}
+
+@media (max-width: 35rem) {
+  .header {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+  }
+
+  .navigation {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
+  .dashboardLabel { display: none; }
+  .headerActions a { min-width: 44px; min-height: 44px; padding-inline: 0; }
+  .hero, .installation { scroll-margin-top: calc(var(--header-height) + var(--header-top) * 2 + 56px); }
+  .agentPicker { gap: .35rem; }
+  .agentPicker button { padding-inline: .55rem; font-size: .8rem; }
+  .agentPicker :is(img, [data-agent-logo]) { width: 16px; height: 16px; }
+  .installCode { flex-direction: column; align-items: stretch; }
+  .installCode button { align-self: end; }
+}

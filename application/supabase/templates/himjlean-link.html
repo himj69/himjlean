@@ -1,0 +1,4 @@
+<h1>Se connecter à himjlean</h1>
+<p>Ouvre ce lien pour accéder à ton espace.</p>
+<p><a href="{{ if eq .RedirectTo "http://localhost:3000/auth/callback?next=%2Fagent" }}http://localhost:3000/auth/callback?next=%2Fagent&amp;token_hash={{ .TokenHash }}{{ else }}{{ .RedirectTo }}{{ if eq .RedirectTo .SiteURL }}/himjlean/auth/retour{{ end }}?token_hash={{ .TokenHash }}{{ end }}&amp;type=email" style="color:#be185d;font-weight:700;text-decoration:underline;">Se connecter</a></p>
+<p>Si tu n’es pas à l’origine de cette demande, ignore cet e-mail.</p>

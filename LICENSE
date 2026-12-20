@@ -1,21 +1,39 @@
-MIT License
+HIMJLEAN — LICENCE DE CONSULTATION ET D’USAGE PERSONNEL NON COMMERCIAL
+Version 1.0 — Copyright (c) 2026 HIMJ Conception
 
-Copyright (c) 2026 HIMJ Conception
+1. Portée
+Cette licence s’applique au code original de l’application dans application/ et
+aux nouveaux documents du dépôt, sauf exceptions expressément indiquées dans
+LICENSES.md. Le plugin et les éléments tiers conservent leurs propres licences.
+Elle n’annule ni ne restreint les droits déjà accordés sur ces éléments, notamment
+sous licence MIT. Il ne s’agit pas d’une licence open source au sens de l’OSI.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. Autorisations
+Vous pouvez consulter et étudier le code. En tant que personne physique, vous
+pouvez le copier, le modifier et l’exécuter pour votre usage personnel, privé et
+non commercial, notamment créer vos propres scripts ou un installateur local.
+Vous pouvez faire un fork et redistribuer le code, y compris modifié, sans
+contrepartie commerciale, avec cette licence et les mentions d’origine, en
+signalant les modifications. Les mêmes restrictions d’usage restent applicables.
+Les droits résultant des conditions de la plateforme d’hébergement restent acquis.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+3. Usages soumis à autorisation écrite préalable
+Tout usage professionnel ou commercial du code couvert requiert l’autorisation
+écrite préalable du titulaire : utilisation pour un employeur ou un client,
+intégration à une offre professionnelle, vente, licence commerciale, exploitation
+d’un service payant ou gratuit dans un cadre commercial, ou service concurrent.
+Ces restrictions ne s’appliquent pas aux éléments sous licence tierce dans la
+mesure où celle-ci accorde déjà ces droits.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+4. Mentions et marques
+Conservez cette licence, les mentions de copyright et les licences tierces.
+Aucun droit sur les marques ou logos n’est accordé, ni aucun droit d’accéder aux
+comptes ou données de tiers. L’accès au service en ligne reste distinct des droits
+sur le code. Pour demander un usage professionnel ou commercial, contactez HIMJ
+Conception via https://www.himjconception.com/#contact.
+
+5. Absence de garantie
+Le code est fourni en l’état, sans garantie de fonctionnement, de sécurité,
+d’adaptation à un besoin ou de maintenance. Dans les limites autorisées par la loi,
+le titulaire et les contributeurs ne répondent pas des dommages résultant de son
+usage. Cette exclusion ne limite pas les droits impératifs applicables.

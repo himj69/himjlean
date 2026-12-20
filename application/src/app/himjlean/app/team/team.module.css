@@ -1,0 +1,75 @@
+/* Organisations partagées : listes, pastilles de rôle, équipe et invitation. */
+
+.sectionHeading { display: flex; align-items: baseline; gap: 8px; margin: 0 0 8px; }
+.sectionHeading h2 { margin: 0; }
+.quota { color: var(--workspace-muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.sectionDivider { width: 100%; height: 0; margin: 24px 0; border: 0; border-top: 1px solid var(--color-header-border); }
+.emptyLine { margin: 0; padding: 12px 16px; border: 1px dashed var(--color-header-border); border-radius: 10px; color: var(--workspace-muted); }
+
+/* La fin de carte porte l'alerte et le rôle, alignés à droite. */
+.orgCard > span:last-child { width: 100%; }
+.cardText { min-width: 0; }
+.cardEnd { display: flex; align-items: center; gap: 12px; margin-left: auto; flex: none; }
+
+.role { display: inline-flex; align-items: center; gap: 6px; color: var(--color-cold-white); font-size: .8rem; font-weight: 500; white-space: nowrap; }
+.roleDot { width: 8px; height: 8px; border-radius: 50%; background: var(--role-color); }
+.role[data-role="owner"] { --role-color: var(--accent-strong); }
+.role[data-role="admin"] { --role-color: var(--tone-yellow); }
+.role[data-role="reader"] { --role-color: var(--tone-blue); }
+
+.alert { display: inline-flex; align-items: center; gap: 6px; color: var(--tone-red); font-size: .8rem; white-space: nowrap; }
+.alertDot { width: 8px; height: 8px; border-radius: 50%; background: var(--tone-red); }
+
+/* Équipe dans les paramètres de l'organisation. */
+.team { margin-top: 32px; }
+.team h2 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.team h3 { margin: 24px 0 8px; font-size: .875rem; font-weight: 600; }
+.memberList, .invitationList {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--color-header-border);
+  border-radius: 10px;
+  background: var(--workspace-surface);
+}
+.memberList li, .invitationList li { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 8px 12px 8px 16px; }
+.memberList li + li, .invitationList li + li { border-top: 1px solid var(--color-header-border); }
+.memberEmail { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.you { margin-left: 6px; color: var(--workspace-muted); font-size: .8rem; }
+.memberActions { display: flex; align-items: center; gap: 8px; flex: none; }
+.memberActions .memberMenu > summary { width: 32px; min-height: 32px; padding: 0; }
+.memberActions select, .inviteForm select, .inviteForm input {
+  border: 1px solid var(--color-header-border);
+  border-radius: 8px;
+  padding: 6px 8px;
+  background: var(--color-hero-bottom);
+  color: var(--color-cold-white);
+  font: inherit;
+  font-size: .82rem;
+}
+.memberActions select:focus-visible, .inviteForm :is(input, select):focus-visible { outline: 2px solid var(--accent-strong); outline-offset: 2px; }
+.invitationMeta { display: grid; flex: 1; min-width: 0; }
+.invitationMeta small { color: var(--workspace-muted); font-size: .78rem; }
+.expired { color: var(--tone-red); }
+.inviteForm { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: end; gap: 8px; }
+.inviteForm label { display: grid; gap: 6px; color: var(--workspace-muted); font-size: .82rem; }
+.inviteForm input { min-width: 0; padding: 7px 10px; font-size: .875rem; }
+.inviteForm :is(input, select) { box-sizing: border-box; height: 34px; }
+.inviteLink { display: grid; gap: 6px; margin-top: 12px; padding: 12px 14px; border: 1px solid var(--color-header-border); border-radius: 10px; background: var(--workspace-surface); }
+.inviteLink p { margin: 0; }
+.linkRow { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.linkValue { flex: 1; min-width: 0; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .78rem; white-space: nowrap; user-select: all; }
+.error { margin: 8px 0 0; color: var(--tone-red); }
+@media (max-width: 38rem) {
+  .inviteForm { grid-template-columns: 1fr; }
+  .memberList li, .invitationList li { flex-wrap: wrap; }
+  .memberEmail { flex-basis: 100%; }
+  .linkRow { flex-wrap: wrap; }
+  .linkValue { flex-basis: 100%; }
+}
+
+/* Fenêtre du quota solo plein. */
+.dialogBody { display: grid; gap: 12px; padding: 4px 24px 24px; }
+.dialogBody p { margin: 0; }
+.dialogActions { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+
