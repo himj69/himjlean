@@ -1,71 +1,43 @@
 # himjlean
 
-Connectez votre agent de code à vos projets himjlean pour retrouver vos tâches, les organiser et avancer sur votre cadrage stratégique sans quitter votre conversation.
+Un serveur MCP et une interface web pour gérer ses tâches de développement depuis son agent de code.
 
-Le plugin installe le serveur MCP himjlean et les consignes qui permettent à l’agent de l’utiliser correctement. Il est disponible pour **Codex** et **Claude Code**. L’intégration **OpenCode** est proposée en bêta.
+**[Voir himjlean en ligne](https://www.himjconception.com/himjlean)** · [Installer le plugin](docs/installation.md) · [Lire l’architecture](docs/architecture.md) · [Conditions d’utilisation du code](LICENSES.md)
 
-La version 0.3.0 ajoute les consignes pour les organisations partagées, les rôles Propriétaire, Admin et Reader, les invitations et les notifications. Le [guide complet](https://www.himjconception.com/himjlean#documentation) présente les outils et les droits de chaque rôle.
+## Ce que fait le produit
 
-## Avant de commencer
+Codex, Claude Code ou OpenCode peuvent retrouver les projets d’une organisation, consulter et modifier les tâches, travailler sur le cadrage stratégique et utiliser les fonctions d’équipe selon les droits du compte. L’interface web permet de suivre ces données, gérer les organisations et autoriser ou révoquer les agents.
 
-- disposer d’un [compte himjlean](https://www.himjconception.com/himjlean) ;
-- avoir installé Codex, Claude Code ou OpenCode ;
-- autoriser l’accès au compte himjlean dans le navigateur pendant l’installation.
+## Ce que contient ce dépôt
 
-## Installer le plugin
+| Dossier | Contenu |
+| --- | --- |
+| `application/src/app/himjlean/` | Page produit, connexion, consentement et espace connecté |
+| `application/src/app/mcp/` | Point d’entrée HTTP du serveur MCP |
+| `application/src/lib/himjlean/` | Outils, contrôles et logique du produit |
+| `application/supabase/` | Migrations, configuration locale de référence et tests SQL |
+| `application/tests/unit/` | Tests ciblés du code himjlean |
+| `plugins/himjlean/` | Plugin et skill pour connecter les agents au service en ligne |
+| `.agents/`, `.claude-plugin/`, `opencode/` | Manifestes des marketplaces et configuration OpenCode |
 
-### Codex
+Les sources applicatives sont sélectionnées depuis le commit de production `b36e9397a8da7567e2deb4e9d51727b28728a222`. Les pages de conseil HIMJ Conception, cas clients, archives privées et fonctionnalités en cours de développement ne sont pas incluses. Les adaptations de présentation et de chemins figurent dans [la provenance](docs/provenance.md) et [le manifeste des sources](docs/source-manifest.json).
 
-```sh
-codex plugin marketplace add himj69/himjlean-plugin
-codex plugin add himjlean@himjlean
-codex mcp login himjlean
-```
+L’objectif est de rendre le fonctionnement du produit lisible. Ce dépôt ne fournit pas d’installateur pour héberger sa propre instance et ne promet pas une configuration autonome prête à lancer. Le plugin configure l’accès au serveur hébergé existant ; il n’installe pas le serveur sur votre ordinateur.
 
-Une page himjlean s’ouvre dans le navigateur. Vérifiez le compte affiché, puis autorisez Codex.
+## Connecter son agent au service
 
-### Claude Code
+Créez ou ouvrez votre compte sur [himjlean](https://www.himjconception.com/himjlean), puis suivez [les instructions Codex, Claude Code et OpenCode](docs/installation.md). L’autorisation s’effectue dans le navigateur. Vérifiez le compte et le domaine affichés avant de consentir ; vous pouvez révoquer l’accès depuis l’interface.
 
-```sh
-claude plugin marketplace add himj69/himjlean-plugin
-claude plugin install himjlean@himjlean
-```
+OpenCode reste en bêta. Après une installation ou une mise à jour, ouvrez une nouvelle conversation pour retrouver les outils.
 
-Dans Claude Code, ouvrez `/mcp`, sélectionnez **himjlean**, puis **Authenticate**. Vérifiez ensuite le compte affiché dans le navigateur et autorisez l’accès.
+## Lecture du code et configuration
 
-### OpenCode — bêta
+Voir [l’architecture](docs/architecture.md) pour le chemin d’un appel web ou MCP. `application/.env.example` décrit les noms des variables, avec des valeurs vides. Les clés privées, jetons, mots de passe et configurations réelles ne doivent jamais être ajoutés au dépôt ou à une issue.
 
-1. Fusionnez la configuration de [`opencode/opencode.json`](opencode/opencode.json) avec votre propre fichier `opencode.json`.
-2. Installez le skill et lancez l’autorisation :
+Les migrations supposent un Supabase compatible avec le serveur OAuth ; créer les applications OAuth et configurer leurs retours est une opération distincte. Les configurations du plugin ciblent le service HIMJ en ligne. Copier ces fichiers ne crée pas une instance personnelle.
 
-```sh
-npx skills add himj69/himjlean-plugin --skill himjlean
-opencode mcp auth himjlean
-```
+## Droits et sécurité
 
-Conservez les autres serveurs déjà présents dans votre configuration OpenCode.
+Le [plugin reste sous licence MIT](LICENSE-MIT). Le code original de l’application est visible sous une [licence d’usage personnel non commercial](LICENSE) : l’apprentissage et les modifications personnelles sont autorisés ; les usages professionnels ou commerciaux demandent un accord écrit. Les [licences tierces](LICENSES.md) restent applicables.
 
-## Vérifier la connexion
-
-Après l’installation, ouvrez une nouvelle conversation et demandez :
-
-> Liste les projets de mon organisation avec himjlean.
-
-L’agent doit utiliser les outils du serveur `himjlean`. S’ils n’apparaissent pas immédiatement, redémarrez votre client puis ouvrez une nouvelle conversation.
-
-## Mettre à jour
-
-Le serveur vous prévient lorsqu’une nouvelle version du plugin est disponible.
-
-| Client | Commande de mise à jour | Ensuite |
-| --- | --- | --- |
-| Codex | `codex plugin marketplace upgrade himjlean && codex plugin add himjlean@himjlean` | Ouvrir une nouvelle conversation |
-| Claude Code | `claude plugin marketplace update himjlean && claude plugin update himjlean@himjlean` | Redémarrer Claude Code |
-| OpenCode | `npx skills update himjlean` | Mettre à jour la version indiquée dans `opencode.json`, puis redémarrer |
-
-## Liens utiles
-
-- [Découvrir himjlean](https://www.himjconception.com/himjlean)
-- [Documentation et installation](https://www.himjconception.com/himjlean#documentation)
-- [Consulter les changements](CHANGELOG.md)
-- [Licence MIT](LICENSE)
+Pour signaler un problème sensible, suivez [SECURITY.md](SECURITY.md) et n’ouvrez pas d’issue contenant des identifiants, données personnelles ou détails d’exploitation.

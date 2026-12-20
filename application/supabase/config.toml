@@ -1,0 +1,41 @@
+project_id = "himjlean"
+
+[auth]
+site_url = "http://127.0.0.1:3100"
+additional_redirect_urls = ["http://127.0.0.1:3100/himjlean/auth/retour", "http://localhost:3100/himjlean/auth/retour"]
+
+[auth.oauth_server]
+enabled = true
+authorization_url_path = "/himjlean/auth/mcp"
+allow_dynamic_registration = false
+
+[auth.hook.custom_access_token]
+enabled = true
+uri = "pg-functions://postgres/public/himjlean_mcp_token_hook"
+
+[auth.email]
+enabled = true
+
+[auth.email.template.magic_link]
+subject = "Se connecter à himjlean"
+content_path = "./supabase/templates/himjlean-link.html"
+
+[auth.email.template.confirmation]
+subject = "Se connecter à himjlean"
+content_path = "./supabase/templates/himjlean-link.html"
+
+[api]
+port = 55321
+
+[db]
+port = 55322
+shadow_port = 55320
+
+[studio]
+port = 55323
+
+[local_smtp]
+port = 55324
+
+[analytics]
+port = 55327
