@@ -41,8 +41,8 @@
       "source": "package-lock.json",
       "destination": "application/package-lock.json",
       "source_sha256": "5ba2f36ad198a92d951ab2efd7ce4a83b6ac25991afb05fa0fe1c3fdbcc6f097",
-      "prepared_sha256": "5ba2f36ad198a92d951ab2efd7ce4a83b6ac25991afb05fa0fe1c3fdbcc6f097",
-      "adaptation": null
+      "prepared_sha256": "207e668787fbb08d8b49962eb3a3a26ac75ae81f292d42097e60e27334cfc9c6",
+      "adaptation": "Correctifs ciblés des dépendances transitives de la copie publique : cross-spawn, semver, TypeScript ESLint et minimatch ; dépendances directes inchangées."
     },
     {
       "source": "package.json",
@@ -1227,5 +1227,12 @@
       "prepared_sha256": "5c51df4c59f4510d8c7dadf07a5c32132228826a3b331da5e286207b4df7ef9c",
       "adaptation": null
     }
-  ]
+  ],
+  "dependency_correction": {
+    "checked_at_utc": "2026-12-20T14:25:47+00:00",
+    "base_preparation_commit": "f5edb8a300aad44ccf75ac6f3c032e8a6bf3fea2",
+    "npm_audit_full_findings": 0,
+    "npm_audit_runtime_findings": 0,
+    "note": "Les corrections du lockfile concernent cette copie uniquement ; la production reste à sa référence source."
+  }
 }
