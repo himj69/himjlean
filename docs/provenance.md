@@ -37,6 +37,12 @@ Le passage interne de minimatch à la version 11 est déclaré par la nouvelle v
 
 Les tests, le lint et le build ont été rejoués avec une installation propre et indépendante des dépendances corrigées. Les audits npm complet et hors développement n’ont remonté aucun avis connu lors de cette vérification ; cela ne certifie pas l’absence de vulnérabilités inconnues.
 
+## Visuels et attributions
+
+Le titulaire a confirmé être propriétaire des logos caméléon et de l’illustration composite et a demandé leur conservation pour présenter son travail. Ces ressources et leurs références sont conservées comme dans la sélection initiale. Aucune suppression de visuel ni adaptation de mise en page n’est appliquée à cette sélection finale.
+
+Les trois icônes identifiant les agents comportent les références de leur source SVGL. Leur attribution et la notice MIT du dépôt amont sont conservées dans `application/public/images/`, sans concéder de nouveaux droits sur les marques concernées.
+
 ## Actualiser la sélection
 
 La publication est manuelle. Après une livraison en production, choisir son commit, sélectionner le seul périmètre himjlean, consigner les adaptations, vérifier les secrets et droits, actualiser la provenance et relire le résultat avant push public. Les développements en cours ne sont pas synchronisés automatiquement.
